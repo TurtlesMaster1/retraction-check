@@ -39,6 +39,10 @@ The scripts need Python 3.8 or newer and no packages.
 - Retraction dates come from Retraction Watch and can differ by a few weeks from the first online notice.
 - No outside expert has checked this. Read the review, the trial and the notice before acting on an entry.
 
+## License
+
+MIT, for both the scripts and the dataset. See `LICENSE`. Retraction dates and reasons come from the Retraction Watch database, so please credit it as well.
+
 ## Credits
 
 Retraction data: the Retraction Watch database, distributed by Crossref (https://gitlab.com/crossref/retraction-watch-data). Citations and full texts: Europe PMC, PubMed and PubMed Central. Earlier work at larger scale: Xu et al., VITALITY Study I, BMJ 2025;389:e082068.
